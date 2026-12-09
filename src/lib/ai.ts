@@ -12,7 +12,7 @@ export type Suggestion = {
   points: number;
 };
 
-const MODEL = "gemini-3.7-flash";
+const MODEL = "gemini-3.5-flash-lite";
 
 const MIN_DAYS_AHEAD = 1;
 const MAX_DAYS_AHEAD = 14;
